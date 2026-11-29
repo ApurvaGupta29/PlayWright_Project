@@ -4,3 +4,9 @@ playwright-report/
 blob-report/
 playwright/.cache/
 .env
+node-v26.13.1.pkg
+.gitignore
+.DS_Store
+*.pkg
+*.dmg
+node_modules/
