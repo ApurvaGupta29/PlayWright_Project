@@ -4,13 +4,14 @@ require('dotenv').config();
 
 module.exports = defineConfig({
   testDir: './tests',
-  timeout: 400000,
+  timeout: 40000, //overall test 
   expect :{
-      timeout: 300000
+      timeout: 30000 //this is for assertion waiting
   },
   reporter:"html",
   use: {
     browserName:"chromium",
+    headless: false
   }
   // fullyParallel: true,
   // forbidOnly: !!process.env.CI,

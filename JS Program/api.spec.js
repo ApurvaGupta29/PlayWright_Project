@@ -6,3 +6,9 @@ test('API: GET request returns 200', async ({ request }) => {
   const body = await response.json();
   expect(body.id).toBe(1);
 });
+/*
+id=#
+tagname*id (tagname is optional)
+classname=. tagname.class
+[AN='AV']
+*/
